@@ -1,0 +1,11 @@
+OM 
+order management
+tracking 
+jio project 
+testing 
+QA 
+DBA
+DEV
+SUPP
+DEVOPS 
+SRE
