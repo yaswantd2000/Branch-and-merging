@@ -21,3 +21,11 @@ servicenow
 AIOPS
 DEVSECOPS
 MLOps
+
+2027
+AI agents
+AI chatbot
+Github copilot
+Azure
+GCP
+
