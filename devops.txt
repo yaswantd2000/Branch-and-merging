@@ -17,3 +17,7 @@ log stack
 AWS
 jira
 servicenow
+
+AIOPS
+DEVSECOPS
+MLOps
